@@ -57,7 +57,7 @@ harbor run -p tasks/check-logs-02 -a <agent> -m <model>
 
 `harbor run --help` lists the agents. Most of them need an API key of the model's maker; Harbor's own pages say how to give it.
 
-Harbor 0.31.0 reads all ten tasks. On 24 December 2026 we ran three of them inside Harbor with Docker, on a slow emulated computer and with longer time limits: with "oracle", `check-logs-02` and `check-video-02` got 1 and `write-logs-02` got 0.11, as it should; with "nop" (an agent that does nothing) all three got 0. The normal limit for grading would have been too short there. On a slow computer add `--verifier-timeout-multiplier 3 --environment-build-timeout-multiplier 12`. **The other seven have not run there yet.** If something breaks, please tell us.
+Harbor 0.31.0 reads all ten tasks. On 24 December 2026 we ran three of them inside Harbor with Docker, on a slow emulated computer: with "oracle", `check-logs-02` and `check-video-02` got 1 and `write-logs-02` got 0.11, as it should; with "nop" (an agent that does nothing) all three got 0. The normal time limits for agent and grading were enough. Only the first build was too slow: it took 23 minutes there, and Harbor allows 10. On a slow computer add `--environment-build-timeout-multiplier 12`. **The other seven have not run there yet.** If something breaks, please tell us.
 
 For `write-logs-02`, "oracle" hands in the plain rule script and gets about 0.11, not 1. We have a reference program that does much better, but we do not publish it: it would help to solve the hidden tasks.
 
