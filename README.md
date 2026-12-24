@@ -57,7 +57,7 @@ harbor run -p tasks/check-logs-02 -a <agent> -m <model>
 
 `harbor run --help` lists the agents. Most of them need an API key of the model's maker; Harbor's own pages say how to give it.
 
-Harbor 0.31.0 reads all ten tasks. **We have not yet run them inside Harbor with Docker**, because our machines have no Docker. If something breaks there, please tell us.
+Harbor 0.31.0 reads all ten tasks. On 24 December 2026 we ran three of them inside Harbor with Docker, on a slow emulated computer and with longer time limits: with "oracle", `check-logs-02` and `check-video-02` got 1 and `write-logs-02` got 0.11, as it should; with "nop" (an agent that does nothing) all three got 0. The normal limit for grading would have been too short there. On a slow computer add `--verifier-timeout-multiplier 3 --environment-build-timeout-multiplier 12`. **The other seven have not run there yet.** If something breaks, please tell us.
 
 For `write-logs-02`, "oracle" hands in the plain rule script and gets about 0.11, not 1. We have a reference program that does much better, but we do not publish it: it would help to solve the hidden tasks.
 
@@ -109,7 +109,7 @@ First results of four AI models exist. We publish them when the final runs are d
 
 One person: Mushood Hanif, software engineer in Lahore, Pakistan. AI agents wrote most of the code and did the reviews, under his direction. Claude, GPT and Gemini models also helped to build or review this benchmark.
 
-**Conflict of interest:** Mushood's project Haga (hagalabs.com) sells a checker for robot data. This benchmark measures who can find faults in robot data. Haga's checker did not make the answers and is not part of the grader.
+**Conflict of interest:** Mushood's project Haga (hagalabs.com) wants to sell a checker for robot data. This benchmark measures who can find faults in robot data. Haga's checker did not make the answers and is not part of the grader.
 
 The program that makes the tasks is not public yet, because its formulas may make the hidden tasks easier. The comment in `tasks/write-logs-02/tests/run_hidden.py` that names `proof/Verifier.tla` points to a file that is not in this repository either.
 
