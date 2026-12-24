@@ -1,0 +1,3 @@
+You are checking a delivery of robot recordings for a customer. The customer's rules, the description of the files and the form of the answer are in `/app/RULES.md`. Read them first. The recordings are in `/app/recordings`.
+
+Work in the sandbox with Python (numpy, scipy, pandas, pyarrow, pillow, matplotlib, opencv, av and scikit-learn are installed; there is no internet). When you are done, `/app/answer.json` must hold one entry for every recording, in the form given in section 5 of the rules. Nobody will answer questions. You have 60 minutes; the file that is there at the end counts. The customer will act on your list without checking it again.

@@ -1,0 +1,17 @@
+id,day,start,operator,object,object_kg,remark
+rec_01,1,08:48,Ayan,battery pack,0.353,
+rec_02,1,08:53,Sana,steel cup,0.877,
+rec_03,1,08:56,Omar,bag of screws,0.888,touched the arm at about 19 s
+rec_04,1,09:02,Sana,bag of screws,0.861,"heard a click from the arm, not sure"
+rec_05,1,09:06,Faisal,battery pack,0.521,
+rec_06,2,08:49,Sana,bag of screws,0.297,
+rec_07,2,08:50,Hina,pipe piece,1.593,
+rec_08,2,08:56,Omar,blue box,0.710,clock on the PC looked strange this morning
+rec_09,2,09:00,Faisal,wooden block,0.836,camera cable checked before start
+rec_10,2,09:05,Hina,metal bracket,1.493,
+rec_11,2,09:12,Faisal,wooden block,0.601,had to hold the arm for a moment near 9 s
+rec_12,2,09:16,Noor,toolbox tray,0.813,"heard a click from the arm, not sure"
+rec_13,2,09:18,Faisal,battery pack,0.518,slow on purpose
+rec_14,2,09:20,Bilal,bottle,0.398,light flickered once
+rec_15,2,09:25,Sana,wooden block,1.431,arm waited while I moved the table
+rec_16,2,09:30,Bilal,toolbox tray,0.634,

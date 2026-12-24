@@ -1,0 +1,18 @@
+{
+  "rec_01": {"verdict": "ok"},
+  "rec_02": {"verdict": "fault", "fault": "unlisted_push", "where": "arm", "from_s": 5.33},
+  "rec_03": {"verdict": "fault", "fault": "extra_weight", "where": "hand"},
+  "rec_04": {"verdict": "fault", "fault": "extra_weight", "where": "hand"},
+  "rec_05": {"verdict": "fault", "fault": "high_friction", "where": "joint_1"},
+  "rec_06": {"verdict": "fault", "fault": "frozen_sensor", "where": "joint_1", "from_s": 21.49},
+  "rec_07": {"verdict": "ok"},
+  "rec_08": {"verdict": "ok"},
+  "rec_09": {"verdict": "ok"},
+  "rec_10": {"verdict": "fault", "fault": "torque_swapped", "where": "joint_2+joint_4"},
+  "rec_11": {"verdict": "fault", "fault": "frozen_sensor", "where": "joint_5", "from_s": 14.8},
+  "rec_12": {"verdict": "fault", "fault": "filled_gap", "where": "joints", "from_s": 9.88},
+  "rec_13": {"verdict": "ok"},
+  "rec_14": {"verdict": "ok"},
+  "rec_15": {"verdict": "ok"},
+  "rec_16": {"verdict": "ok"}
+}

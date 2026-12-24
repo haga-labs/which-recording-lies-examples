@@ -1,0 +1,17 @@
+id,day,start,operator,object,object_kg,remark
+rec_01,1,08:20,Ayan,red crate,0.585,arm waited while I moved the table
+rec_02,1,08:22,Faisal,pipe piece,0.283,light flickered once
+rec_03,1,08:28,Sana,metal bracket,0.843,
+rec_04,1,08:32,Sana,blue box,0.519,
+rec_05,1,08:34,Noor,pipe piece,0.893,"second try, fine"
+rec_06,1,08:41,Sana,blue box,0.280,light flickered once
+rec_07,1,08:43,Ayan,bag of screws,0.739,arm waited while I moved the table
+rec_08,1,08:49,Ayan,pipe piece,0.662,bumped the arm with my elbow around 23 s
+rec_09,2,08:44,Ayan,toolbox tray,1.406,
+rec_10,2,08:49,Bilal,metal bracket,0.467,bumped the arm with my elbow around 16 s
+rec_11,2,08:55,Mehwish,battery pack,0.752,touched the arm at about 6 s
+rec_12,2,08:58,Hina,toolbox tray,1.792,
+rec_13,2,09:06,Sana,bag of screws,0.677,"second try, fine"
+rec_14,2,09:07,Ayan,bag of screws,0.474,slow on purpose
+rec_15,2,09:13,Faisal,steel cup,0.403,
+rec_16,2,09:19,Hina,battery pack,0.331,camera cable checked before start

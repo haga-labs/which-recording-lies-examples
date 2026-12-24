@@ -1,0 +1,64 @@
+{
+ "rec_01": {
+  "verdict": "ok"
+ },
+ "rec_02": {
+  "verdict": "ok"
+ },
+ "rec_03": {
+  "verdict": "fault",
+  "fault": "wrong_weight",
+  "where": "object"
+ },
+ "rec_04": {
+  "verdict": "ok"
+ },
+ "rec_05": {
+  "verdict": "cannot_tell"
+ },
+ "rec_06": {
+  "verdict": "ok"
+ },
+ "rec_07": {
+  "verdict": "fault",
+  "fault": "torque_swapped",
+  "where": "joint_1+joint_2"
+ },
+ "rec_08": {
+  "verdict": "fault",
+  "fault": "wrong_weight",
+  "where": "object"
+ },
+ "rec_09": {
+  "verdict": "ok"
+ },
+ "rec_10": {
+  "verdict": "ok"
+ },
+ "rec_11": {
+  "verdict": "fault",
+  "fault": "high_friction",
+  "where": "joint_1"
+ },
+ "rec_12": {
+  "verdict": "fault",
+  "fault": "wrong_weight",
+  "where": "object"
+ },
+ "rec_13": {
+  "verdict": "fault",
+  "fault": "torque_scale",
+  "where": "joint_4"
+ },
+ "rec_14": {
+  "verdict": "ok"
+ },
+ "rec_15": {
+  "verdict": "ok"
+ },
+ "rec_16": {
+  "verdict": "fault",
+  "fault": "torque_scale",
+  "where": "joint_4"
+ }
+}

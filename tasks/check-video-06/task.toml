@@ -1,0 +1,29 @@
+schema_version = "1.4"
+artifacts = ["/app/answer.json"]
+
+[task]
+name = "haga/check-video-06"
+description = "Find what is wrong with a delivery of 20 robot recordings"
+keywords = ["robotics", "data quality", "physical engineering", "long-horizon", "blind test"]
+
+[metadata]
+level = "very hard"
+kind = "check"
+
+[agent]
+timeout_sec = 3600.0
+
+[verifier]
+environment_mode = "separate"
+timeout_sec = 120.0
+
+[verifier.environment]
+network_mode = "no-network"
+cpus = 4
+memory_mb = 8192
+
+[environment]
+network_mode = "no-network"
+cpus = 2
+memory_mb = 8192
+storage_mb = 10240

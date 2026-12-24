@@ -1,0 +1,22 @@
+{
+  "rec_01": {"verdict": "cannot_tell", "where": "video"},
+  "rec_02": {"verdict": "fault", "fault": "late_video", "where": "video"},
+  "rec_03": {"verdict": "fault", "fault": "not_placed", "where": "object"},
+  "rec_04": {"verdict": "ok"},
+  "rec_05": {"verdict": "ok"},
+  "rec_06": {"verdict": "ok"},
+  "rec_07": {"verdict": "fault", "fault": "wrong_video", "where": "video"},
+  "rec_08": {"verdict": "ok"},
+  "rec_09": {"verdict": "fault", "fault": "wrong_object", "where": "purple"},
+  "rec_10": {"verdict": "ok"},
+  "rec_11": {"verdict": "fault", "fault": "not_placed", "where": "object"},
+  "rec_12": {"verdict": "ok"},
+  "rec_13": {"verdict": "fault", "fault": "wrong_video", "where": "video"},
+  "rec_14": {"verdict": "fault", "fault": "wrong_video", "where": "video"},
+  "rec_15": {"verdict": "ok"},
+  "rec_16": {"verdict": "fault", "fault": "camera_moved", "where": "camera", "from_s": 4.39},
+  "rec_17": {"verdict": "fault", "fault": "not_placed", "where": "object"},
+  "rec_18": {"verdict": "ok"},
+  "rec_19": {"verdict": "fault", "fault": "wrong_place", "where": "green"},
+  "rec_20": {"verdict": "cannot_tell", "where": "video"}
+}

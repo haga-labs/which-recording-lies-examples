@@ -1,0 +1,50 @@
+<?xml version="1.0"?>
+<robot name="arm">
+  <link name="base"/>
+  <link name="link_1">
+  </link>
+  <link name="link_2">
+  </link>
+  <link name="link_3">
+  </link>
+  <link name="link_4">
+  </link>
+  <link name="link_5">
+  </link>
+  <link name="link_6">
+  </link>
+  <link name="hand"/>
+  <joint name="joint_1" type="revolute">
+    <parent link="base"/><child link="link_1"/>
+    <origin xyz="0.00000 0.00000 0.16599" rpy="0 0 0"/><axis xyz="0.00000 0.00000 1.00000"/>
+    <limit lower="-2.7704" upper="2.7704" velocity="2.526" effort="90.0"/>
+  </joint>
+  <joint name="joint_2" type="revolute">
+    <parent link="link_1"/><child link="link_2"/>
+    <origin xyz="0.00000 0.08832 0.00000" rpy="0 0 0"/><axis xyz="0.00000 1.00000 0.00000"/>
+    <limit lower="-2.0387" upper="2.0387" velocity="2.579" effort="110.0"/>
+  </joint>
+  <joint name="joint_3" type="revolute">
+    <parent link="link_2"/><child link="link_3"/>
+    <origin xyz="0.00000 -0.02229 0.32264" rpy="0 0 0"/><axis xyz="0.00000 1.00000 0.00000"/>
+    <limit lower="-2.4594" upper="2.4594" velocity="3.187" effort="70.0"/>
+  </joint>
+  <joint name="joint_4" type="revolute">
+    <parent link="link_3"/><child link="link_4"/>
+    <origin xyz="0.00000 0.00000 0.30228" rpy="0 0 0"/><axis xyz="0.00000 1.00000 0.00000"/>
+    <limit lower="-2.9834" upper="2.9834" velocity="3.873" effort="22.0"/>
+  </joint>
+  <joint name="joint_5" type="revolute">
+    <parent link="link_4"/><child link="link_5"/>
+    <origin xyz="0.00000 0.07255 0.00000" rpy="0 0 0"/><axis xyz="0.00000 0.00000 1.00000"/>
+    <limit lower="-2.0861" upper="2.0861" velocity="3.850" effort="18.0"/>
+  </joint>
+  <joint name="joint_6" type="revolute">
+    <parent link="link_5"/><child link="link_6"/>
+    <origin xyz="0.00000 0.00000 0.07934" rpy="0 0 0"/><axis xyz="0.00000 1.00000 0.00000"/>
+    <limit lower="-2.9236" upper="2.9236" velocity="4.530" effort="12.0"/>
+  </joint>
+  <joint name="hand_fixed" type="fixed">
+    <parent link="link_6"/><child link="hand"/><origin xyz="0.00000 0.13881 0.00000" rpy="-1.57080 0.00000 0.00000"/>
+  </joint>
+</robot>

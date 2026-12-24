@@ -1,0 +1,17 @@
+id,day,start,operator,object,object_kg,remark
+rec_01,1,08:26,Faisal,red crate,0.554,slow on purpose
+rec_02,1,08:30,Sana,metal bracket,0.435,arm waited while I moved the table
+rec_03,1,08:34,Bilal,bottle,1.598,slow on purpose
+rec_04,1,08:36,Bilal,pipe piece,0.561,
+rec_05,1,08:40,Ayan,wooden block,0.725,arm waited while I moved the table
+rec_06,2,08:29,Bilal,toolbox tray,0.544,clock on the PC looked strange this morning
+rec_07,2,08:36,Omar,red crate,0.796,
+rec_08,2,08:40,Bilal,bag of screws,0.748,camera cable checked before start
+rec_09,2,08:46,Mehwish,red crate,0.302,touched the arm at about 12 s
+rec_10,2,08:52,Ayan,toolbox tray,0.362,tracker stand may have been touched?
+rec_11,2,08:55,Noor,pipe piece,1.700,bumped the arm with my elbow around 4 s
+rec_12,2,08:59,Omar,pipe piece,0.824,bumped the arm with my elbow around 7 s
+rec_13,2,09:01,Hina,wooden block,0.739,light flickered once
+rec_14,2,09:08,Hina,blue box,1.365,arm waited while I moved the table
+rec_15,2,09:11,Faisal,wooden block,0.336,"second try, fine"
+rec_16,2,09:15,Noor,red crate,0.442,slow on purpose

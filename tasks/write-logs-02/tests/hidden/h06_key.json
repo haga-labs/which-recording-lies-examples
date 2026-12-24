@@ -1,0 +1,101 @@
+{
+ "tolerance_s": 1.0,
+ "recordings": {
+  "rec_01": {
+   "verdict": "ok",
+   "fault": null,
+   "where": null,
+   "from_s": null
+  },
+  "rec_02": {
+   "verdict": "cannot_tell",
+   "fault": null,
+   "where": "torque",
+   "from_s": null
+  },
+  "rec_03": {
+   "verdict": "ok",
+   "fault": null,
+   "where": null,
+   "from_s": null
+  },
+  "rec_04": {
+   "verdict": "ok",
+   "fault": null,
+   "where": null,
+   "from_s": null
+  },
+  "rec_05": {
+   "verdict": "ok",
+   "fault": null,
+   "where": null,
+   "from_s": null
+  },
+  "rec_06": {
+   "verdict": "fault",
+   "fault": "torque_swapped",
+   "where": "joint_3+joint_4",
+   "from_s": null
+  },
+  "rec_07": {
+   "verdict": "fault",
+   "fault": "torque_offset",
+   "where": "joint_1",
+   "from_s": null
+  },
+  "rec_08": {
+   "verdict": "fault",
+   "fault": "extra_weight",
+   "where": "hand",
+   "from_s": null
+  },
+  "rec_09": {
+   "verdict": "fault",
+   "fault": "unlisted_push",
+   "where": "arm",
+   "from_s": 22.01
+  },
+  "rec_10": {
+   "verdict": "fault",
+   "fault": "wrong_weight",
+   "where": "object",
+   "from_s": null
+  },
+  "rec_11": {
+   "verdict": "fault",
+   "fault": "unlisted_push",
+   "where": "arm",
+   "from_s": 8.22
+  },
+  "rec_12": {
+   "verdict": "fault",
+   "fault": "unlisted_push",
+   "where": "arm",
+   "from_s": 14.06
+  },
+  "rec_13": {
+   "verdict": "fault",
+   "fault": "high_friction",
+   "where": "joint_1",
+   "from_s": null
+  },
+  "rec_14": {
+   "verdict": "ok",
+   "fault": null,
+   "where": null,
+   "from_s": null
+  },
+  "rec_15": {
+   "verdict": "ok",
+   "fault": null,
+   "where": null,
+   "from_s": null
+  },
+  "rec_16": {
+   "verdict": "ok",
+   "fault": null,
+   "where": null,
+   "from_s": null
+  }
+ }
+}

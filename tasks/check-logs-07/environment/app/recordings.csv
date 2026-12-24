@@ -1,0 +1,37 @@
+id,day,start,operator,object,object_kg,remark
+rec_01,1,08:54,Noor,pipe piece,0.379,clock on the PC looked strange this morning
+rec_02,1,08:57,Noor,battery pack,0.794,
+rec_03,1,09:04,Noor,blue box,0.298,
+rec_04,1,09:06,Faisal,red crate,0.790,slow on purpose
+rec_05,1,09:12,Mehwish,pipe piece,0.425,"second try, fine"
+rec_06,1,09:14,Sana,wooden block,0.589,"I leaned on the arm at about 5 s, kept the take"
+rec_07,1,09:16,Ayan,pipe piece,0.258,slow on purpose
+rec_08,1,09:21,Omar,metal bracket,0.791,arm waited while I moved the table
+rec_09,1,09:28,Sana,metal bracket,0.250,"second try, fine"
+rec_10,1,09:33,Hina,toolbox tray,0.751,camera cable checked before start
+rec_11,1,09:34,Omar,bag of screws,0.641,camera cable checked before start
+rec_12,1,09:38,Bilal,wooden block,0.552,
+rec_13,2,08:11,Ayan,bottle,1.450,
+rec_14,2,08:16,Ayan,wooden block,0.438,
+rec_15,2,08:19,Mehwish,bag of screws,0.599,slow on purpose
+rec_16,2,08:21,Mehwish,steel cup,0.549,
+rec_17,2,08:26,Ayan,steel cup,0.781,good take
+rec_18,3,08:57,Hina,battery pack,0.292,
+rec_19,3,09:01,Ayan,blue box,0.620,
+rec_20,3,09:07,Faisal,wooden block,0.768,good take
+rec_21,3,09:08,Sana,wooden block,0.617,good take
+rec_22,3,09:10,Sana,bottle,0.419,light flickered once
+rec_23,3,09:15,Faisal,battery pack,0.613,
+rec_24,3,09:21,Mehwish,steel cup,0.333,
+rec_25,3,09:27,Ayan,battery pack,0.352,"operator was tired, maybe redo"
+rec_26,3,09:32,Mehwish,bag of screws,0.771,"second try, fine"
+rec_27,3,09:35,Sana,bag of screws,0.513,light flickered once
+rec_28,3,09:40,Sana,steel cup,0.380,
+rec_29,3,09:46,Mehwish,battery pack,0.319,good take
+rec_30,3,09:52,Bilal,bottle,0.282,arm waited while I moved the table
+rec_31,3,09:56,Omar,bag of screws,0.474,light flickered once
+rec_32,3,10:00,Noor,toolbox tray,0.669,arm waited while I moved the table
+rec_33,3,10:04,Faisal,blue box,0.547,
+rec_34,3,10:10,Sana,blue box,0.317,
+rec_35,3,10:16,Faisal,battery pack,0.486,bumped the arm with my elbow around 6 s
+rec_36,3,10:21,Hina,toolbox tray,0.479,

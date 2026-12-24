@@ -1,0 +1,25 @@
+id,day,start,operator,object,object_kg,remark
+rec_01,1,08:28,Ayan,red crate,0.689,
+rec_02,1,08:31,Sana,bottle,0.315,
+rec_03,1,08:33,Ayan,blue box,0.746,
+rec_04,1,08:36,Omar,toolbox tray,0.529,good take
+rec_05,1,08:38,Hina,pipe piece,0.781,
+rec_06,2,08:32,Ayan,battery pack,0.570,camera cable checked before start
+rec_07,2,08:36,Hina,pipe piece,0.745,touched the arm at about 19 s
+rec_08,2,08:40,Hina,toolbox tray,0.552,"second try, fine"
+rec_09,2,08:46,Faisal,bottle,0.312,light flickered once
+rec_10,2,08:53,Noor,metal bracket,0.710,light flickered once
+rec_11,2,08:57,Sana,metal bracket,1.449,"second try, fine"
+rec_12,2,09:00,Hina,red crate,0.310,
+rec_13,3,08:08,Omar,blue box,0.723,bumped the arm with my elbow around 13 s
+rec_14,3,08:13,Mehwish,wooden block,0.738,light flickered once
+rec_15,3,08:20,Noor,red crate,0.528,good take
+rec_16,3,08:24,Sana,metal bracket,0.445,
+rec_17,3,08:26,Sana,red crate,0.694,
+rec_18,3,08:32,Omar,wooden block,0.258,
+rec_19,3,08:37,Faisal,red crate,0.425,arm waited while I moved the table
+rec_20,3,08:44,Mehwish,bag of screws,0.476,light flickered once
+rec_21,3,08:50,Mehwish,toolbox tray,0.378,
+rec_22,3,08:57,Ayan,steel cup,0.603,arm waited while I moved the table
+rec_23,3,09:04,Hina,battery pack,1.651,"second try, fine"
+rec_24,3,09:07,Bilal,bottle,0.699,good take

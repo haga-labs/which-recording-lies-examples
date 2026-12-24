@@ -1,0 +1,11 @@
+id,day,start,operator,object,object_kg,remark
+rec_01,1,08:15,Omar,bag of screws,0.668,"second try, fine"
+rec_02,1,08:19,Noor,pipe piece,0.570,
+rec_03,1,08:23,Noor,red crate,0.456,good take
+rec_04,1,08:26,Noor,battery pack,0.327,
+rec_05,1,08:29,Faisal,red crate,0.504,
+rec_06,1,08:35,Noor,bag of screws,0.355,
+rec_07,1,08:41,Mehwish,pipe piece,0.268,arm waited while I moved the table
+rec_08,1,08:45,Omar,wooden block,0.304,
+rec_09,1,08:49,Hina,red crate,0.451,I think the marker plate is a bit loose
+rec_10,1,08:55,Sana,toolbox tray,0.616,"second try, fine"

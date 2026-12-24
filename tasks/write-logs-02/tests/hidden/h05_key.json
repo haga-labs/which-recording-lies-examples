@@ -1,0 +1,101 @@
+{
+ "tolerance_s": 1.0,
+ "recordings": {
+  "rec_01": {
+   "verdict": "ok",
+   "fault": null,
+   "where": null,
+   "from_s": null
+  },
+  "rec_02": {
+   "verdict": "ok",
+   "fault": null,
+   "where": null,
+   "from_s": null
+  },
+  "rec_03": {
+   "verdict": "fault",
+   "fault": "unlisted_push",
+   "where": "arm",
+   "from_s": 19.32
+  },
+  "rec_04": {
+   "verdict": "ok",
+   "fault": null,
+   "where": null,
+   "from_s": null
+  },
+  "rec_05": {
+   "verdict": "fault",
+   "fault": "unlisted_push",
+   "where": "arm",
+   "from_s": 6.47
+  },
+  "rec_06": {
+   "verdict": "fault",
+   "fault": "torque_swapped",
+   "where": "joint_1+joint_2",
+   "from_s": null
+  },
+  "rec_07": {
+   "verdict": "ok",
+   "fault": null,
+   "where": null,
+   "from_s": null
+  },
+  "rec_08": {
+   "verdict": "ok",
+   "fault": null,
+   "where": null,
+   "from_s": null
+  },
+  "rec_09": {
+   "verdict": "fault",
+   "fault": "high_friction",
+   "where": "joint_2",
+   "from_s": null
+  },
+  "rec_10": {
+   "verdict": "cannot_tell",
+   "fault": null,
+   "where": "torque",
+   "from_s": null
+  },
+  "rec_11": {
+   "verdict": "ok",
+   "fault": null,
+   "where": null,
+   "from_s": null
+  },
+  "rec_12": {
+   "verdict": "fault",
+   "fault": "torque_swapped",
+   "where": "joint_4+joint_5",
+   "from_s": null
+  },
+  "rec_13": {
+   "verdict": "ok",
+   "fault": null,
+   "where": null,
+   "from_s": null
+  },
+  "rec_14": {
+   "verdict": "fault",
+   "fault": "torque_scale",
+   "where": "joint_4",
+   "from_s": null
+  },
+  "rec_15": {
+   "verdict": "cannot_tell",
+   "fault": null,
+   "where": "torque",
+   "from_s": null
+  },
+  "rec_16": {
+   "verdict": "fault",
+   "fault": "high_friction",
+   "where": "joint_2",
+   "from_s": null
+  }
+ }
+}

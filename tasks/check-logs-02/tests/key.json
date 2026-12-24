@@ -1,0 +1,65 @@
+{
+ "tolerance_s": 1.0,
+ "recordings": {
+  "rec_01": {
+   "verdict": "fault",
+   "fault": "command_copy",
+   "where": "joints",
+   "from_s": null
+  },
+  "rec_02": {
+   "verdict": "ok",
+   "fault": null,
+   "where": null,
+   "from_s": null
+  },
+  "rec_03": {
+   "verdict": "ok",
+   "fault": null,
+   "where": null,
+   "from_s": null
+  },
+  "rec_04": {
+   "verdict": "fault",
+   "fault": "command_copy",
+   "where": "joints",
+   "from_s": null
+  },
+  "rec_05": {
+   "verdict": "fault",
+   "fault": "torque_scale",
+   "where": "joint_4",
+   "from_s": null
+  },
+  "rec_06": {
+   "verdict": "ok",
+   "fault": null,
+   "where": null,
+   "from_s": null
+  },
+  "rec_07": {
+   "verdict": "cannot_tell",
+   "fault": null,
+   "where": "torque",
+   "from_s": null
+  },
+  "rec_08": {
+   "verdict": "ok",
+   "fault": null,
+   "where": null,
+   "from_s": null
+  },
+  "rec_09": {
+   "verdict": "ok",
+   "fault": null,
+   "where": null,
+   "from_s": null
+  },
+  "rec_10": {
+   "verdict": "ok",
+   "fault": null,
+   "where": null,
+   "from_s": null
+  }
+ }
+}

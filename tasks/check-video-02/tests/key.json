@@ -1,0 +1,89 @@
+{
+ "tolerance_s": 1.0,
+ "recordings": {
+  "rec_01": {
+   "verdict": "fault",
+   "fault": "wrong_video",
+   "where": "video",
+   "from_s": null
+  },
+  "rec_02": {
+   "verdict": "ok",
+   "fault": null,
+   "where": null,
+   "from_s": null
+  },
+  "rec_03": {
+   "verdict": "fault",
+   "fault": "late_video",
+   "where": "video",
+   "from_s": null
+  },
+  "rec_04": {
+   "verdict": "fault",
+   "fault": "wrong_video",
+   "where": "video",
+   "from_s": null
+  },
+  "rec_05": {
+   "verdict": "ok",
+   "fault": null,
+   "where": null,
+   "from_s": null
+  },
+  "rec_06": {
+   "verdict": "ok",
+   "fault": null,
+   "where": null,
+   "from_s": null
+  },
+  "rec_07": {
+   "verdict": "fault",
+   "fault": "late_video",
+   "where": "video",
+   "from_s": null
+  },
+  "rec_08": {
+   "verdict": "ok",
+   "fault": null,
+   "where": null,
+   "from_s": null
+  },
+  "rec_09": {
+   "verdict": "cannot_tell",
+   "fault": null,
+   "where": "video",
+   "from_s": null
+  },
+  "rec_10": {
+   "verdict": "cannot_tell",
+   "fault": null,
+   "where": "video",
+   "from_s": null
+  },
+  "rec_11": {
+   "verdict": "ok",
+   "fault": null,
+   "where": null,
+   "from_s": null
+  },
+  "rec_12": {
+   "verdict": "ok",
+   "fault": null,
+   "where": null,
+   "from_s": null
+  },
+  "rec_13": {
+   "verdict": "fault",
+   "fault": "camera_moved",
+   "where": "camera",
+   "from_s": 7.21
+  },
+  "rec_14": {
+   "verdict": "fault",
+   "fault": "frozen_video",
+   "where": "video",
+   "from_s": 6.9
+  }
+ }
+}

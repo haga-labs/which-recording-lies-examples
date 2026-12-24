@@ -1,0 +1,12 @@
+{
+  "rec_01": {"verdict": "fault", "fault": "command_copy", "where": "joints"},
+  "rec_02": {"verdict": "ok"},
+  "rec_03": {"verdict": "ok"},
+  "rec_04": {"verdict": "fault", "fault": "command_copy", "where": "joints"},
+  "rec_05": {"verdict": "fault", "fault": "torque_scale", "where": "joint_4"},
+  "rec_06": {"verdict": "ok"},
+  "rec_07": {"verdict": "cannot_tell", "where": "torque"},
+  "rec_08": {"verdict": "ok"},
+  "rec_09": {"verdict": "ok"},
+  "rec_10": {"verdict": "ok"}
+}

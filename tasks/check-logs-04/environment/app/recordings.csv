@@ -1,0 +1,17 @@
+id,day,start,operator,object,object_kg,remark
+rec_01,1,08:40,Mehwish,blue box,0.499,tracker stand may have been touched?
+rec_02,1,08:46,Mehwish,toolbox tray,0.537,"second try, fine"
+rec_03,1,08:51,Sana,metal bracket,1.617,
+rec_04,1,08:56,Noor,toolbox tray,0.647,slow on purpose
+rec_05,1,08:59,Hina,toolbox tray,0.277,
+rec_06,1,09:05,Ayan,pipe piece,0.326,
+rec_07,1,09:12,Hina,toolbox tray,0.340,
+rec_08,1,09:19,Bilal,red crate,0.500,camera cable checked before start
+rec_09,1,09:24,Faisal,bag of screws,0.407,slow on purpose
+rec_10,2,08:36,Ayan,blue box,0.365,
+rec_11,2,08:42,Omar,battery pack,0.622,
+rec_12,2,08:47,Bilal,bottle,0.258,
+rec_13,2,08:51,Noor,wooden block,0.680,
+rec_14,2,08:57,Bilal,steel cup,0.266,
+rec_15,2,09:04,Bilal,blue box,1.797,camera cable checked before start
+rec_16,2,09:06,Bilal,bag of screws,0.301,slow on purpose

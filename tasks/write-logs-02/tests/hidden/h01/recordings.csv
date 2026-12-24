@@ -1,0 +1,17 @@
+id,day,start,operator,object,object_kg,remark
+rec_01,1,08:42,Mehwish,wooden block,0.299,good take
+rec_02,1,08:48,Faisal,wooden block,0.601,slow on purpose
+rec_03,1,08:52,Noor,metal bracket,0.446,camera cable checked before start
+rec_04,1,08:55,Bilal,wooden block,0.670,
+rec_05,1,09:02,Faisal,wooden block,0.335,
+rec_06,1,09:05,Mehwish,wooden block,0.362,light flickered once
+rec_07,1,09:10,Sana,steel cup,0.409,"operator was tired, maybe redo"
+rec_08,1,09:11,Sana,red crate,0.685,camera cable checked before start
+rec_09,1,09:17,Noor,bottle,0.415,good take
+rec_10,1,09:20,Bilal,wooden block,0.866,light flickered once
+rec_11,1,09:24,Bilal,wooden block,0.673,bumped the arm with my elbow around 19 s
+rec_12,2,08:05,Sana,steel cup,0.681,"I leaned on the arm at about 8 s, kept the take"
+rec_13,2,08:11,Mehwish,blue box,0.900,"second try, fine"
+rec_14,2,08:17,Ayan,wooden block,0.603,camera cable checked before start
+rec_15,2,08:20,Ayan,toolbox tray,0.755,
+rec_16,2,08:24,Bilal,bottle,0.799,

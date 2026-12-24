@@ -1,0 +1,21 @@
+id,day,start,operator,instruction,success,remark
+rec_01,1,08:32,Omar,Put the purple ball on the orange plate.,yes,light flickered once
+rec_02,1,08:34,Faisal,Pick up the white can and place it on the orange plate.,yes,arm waited while I moved the table
+rec_03,1,08:35,Sana,Pick up the black can and place it on the pink plate.,yes,slow on purpose
+rec_04,1,08:39,Sana,Put the purple ball on the orange plate.,no,
+rec_05,1,08:42,Hina,Put the orange can on the blue plate.,no,
+rec_06,1,08:44,Noor,Move the purple brick to the yellow plate.,yes,camera cable checked before start
+rec_07,1,08:48,Faisal,Put the blue box on the pink plate.,yes,light flickered once
+rec_08,1,08:52,Noor,Move the green box to the purple plate.,yes,
+rec_09,1,08:56,Mehwish,Put the orange box on the white plate.,yes,arm waited while I moved the table
+rec_10,1,09:00,Mehwish,Move the blue ball to the green plate.,no,
+rec_11,2,08:00,Noor,Pick up the pink brick and place it on the green plate.,yes,good take
+rec_12,2,08:05,Bilal,Move the white ball to the orange plate.,yes,"second try, fine"
+rec_13,2,08:07,Noor,Put the blue can on the orange plate.,yes,camera cable checked before start
+rec_14,2,08:10,Sana,Pick up the white ball and place it on the brown plate.,yes,arm waited while I moved the table
+rec_15,2,08:13,Faisal,Pick up the red ball and place it on the black plate.,yes,good take
+rec_16,2,08:15,Noor,Put the yellow ball on the blue plate.,no,"second try, fine"
+rec_17,2,08:19,Hina,Pick up the yellow can and place it on the red plate.,yes,slow on purpose
+rec_18,2,08:22,Hina,Pick up the orange brick and place it on the black plate.,yes,good take
+rec_19,2,08:24,Noor,Pick up the brown ball and place it on the white plate.,yes,
+rec_20,2,08:27,Faisal,Pick up the blue can and place it on the brown plate.,no,

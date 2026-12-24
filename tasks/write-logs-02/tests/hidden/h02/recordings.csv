@@ -1,0 +1,17 @@
+id,day,start,operator,object,object_kg,remark
+rec_01,1,08:58,Ayan,toolbox tray,1.653,
+rec_02,1,09:04,Noor,toolbox tray,0.468,good take
+rec_03,1,09:08,Bilal,blue box,0.776,had to hold the arm for a moment near 15 s
+rec_04,1,09:14,Noor,bag of screws,0.800,"I leaned on the arm at about 6 s, kept the take"
+rec_05,1,09:17,Noor,metal bracket,0.566,touched the arm at about 20 s
+rec_06,1,09:20,Mehwish,bag of screws,0.538,camera cable checked before start
+rec_07,2,08:42,Omar,bottle,0.539,"I leaned on the arm at about 12 s, kept the take"
+rec_08,2,08:47,Ayan,red crate,0.787,
+rec_09,2,08:52,Hina,pipe piece,1.374,arm waited while I moved the table
+rec_10,2,08:58,Bilal,wooden block,0.415,
+rec_11,2,09:04,Omar,wooden block,1.350,slow on purpose
+rec_12,2,09:05,Omar,bottle,0.466,slow on purpose
+rec_13,2,09:09,Mehwish,battery pack,0.378,slow on purpose
+rec_14,2,09:13,Bilal,battery pack,0.254,slow on purpose
+rec_15,2,09:19,Sana,blue box,0.418,had to hold the arm for a moment near 7 s
+rec_16,2,09:24,Bilal,wooden block,0.266,good take

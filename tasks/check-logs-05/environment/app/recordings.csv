@@ -1,0 +1,27 @@
+id,day,start,operator,object,object_kg,remark
+rec_01,1,08:58,Noor,steel cup,0.673,arm waited while I moved the table
+rec_02,1,09:01,Ayan,toolbox tray,0.741,camera cable checked before start
+rec_03,1,09:07,Sana,pipe piece,0.268,"second try, fine"
+rec_04,1,09:10,Hina,steel cup,0.744,"second try, fine"
+rec_05,1,09:14,Bilal,toolbox tray,0.683,"second try, fine"
+rec_06,1,09:20,Mehwish,metal bracket,0.619,
+rec_07,1,09:24,Faisal,pipe piece,0.832,
+rec_08,2,08:56,Sana,red crate,0.385,light flickered once
+rec_09,2,09:03,Noor,red crate,0.811,arm waited while I moved the table
+rec_10,2,09:07,Ayan,steel cup,0.634,
+rec_11,2,09:12,Omar,wooden block,0.580,"second try, fine"
+rec_12,2,09:18,Mehwish,metal bracket,0.815,arm waited while I moved the table
+rec_13,3,08:06,Mehwish,metal bracket,0.617,arm waited while I moved the table
+rec_14,3,08:09,Bilal,battery pack,0.515,
+rec_15,3,08:11,Sana,toolbox tray,0.781,good take
+rec_16,3,08:14,Bilal,wooden block,0.744,light flickered once
+rec_17,3,08:20,Omar,battery pack,0.594,slow on purpose
+rec_18,3,08:22,Omar,metal bracket,0.625,slow on purpose
+rec_19,3,08:28,Noor,steel cup,0.403,
+rec_20,3,08:34,Faisal,steel cup,1.393,slow on purpose
+rec_21,3,08:38,Sana,steel cup,0.831,"second try, fine"
+rec_22,3,08:40,Faisal,battery pack,0.353,light flickered once
+rec_23,3,08:42,Sana,battery pack,0.661,camera cable checked before start
+rec_24,3,08:44,Hina,toolbox tray,0.459,slow on purpose
+rec_25,3,08:48,Noor,battery pack,0.424,light flickered once
+rec_26,3,08:51,Bilal,pipe piece,0.655,

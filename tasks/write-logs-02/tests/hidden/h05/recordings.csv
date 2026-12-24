@@ -1,0 +1,17 @@
+id,day,start,operator,object,object_kg,remark
+rec_01,1,08:53,Bilal,pipe piece,0.272,
+rec_02,1,08:55,Hina,bag of screws,0.817,touched the arm at about 10 s
+rec_03,1,09:01,Bilal,blue box,0.351,bumped the arm with my elbow around 11 s
+rec_04,1,09:04,Hina,bag of screws,0.705,"second try, fine"
+rec_05,1,09:10,Ayan,battery pack,0.428,
+rec_06,1,09:15,Bilal,metal bracket,0.818,bumped the arm with my elbow around 8 s
+rec_07,2,08:19,Bilal,metal bracket,0.294,
+rec_08,2,08:23,Mehwish,pipe piece,0.429,"second try, fine"
+rec_09,2,08:26,Ayan,wooden block,0.656,
+rec_10,2,08:33,Faisal,battery pack,0.601,
+rec_11,2,08:37,Sana,steel cup,0.308,"heard a click from the arm, not sure"
+rec_12,2,08:43,Ayan,battery pack,0.793,
+rec_13,2,08:50,Hina,toolbox tray,0.576,camera cable checked before start
+rec_14,2,08:55,Bilal,metal bracket,0.272,good take
+rec_15,2,08:58,Noor,toolbox tray,0.518,"heard a click from the arm, not sure"
+rec_16,2,09:00,Sana,steel cup,0.595,

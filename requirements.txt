@@ -1,0 +1,9 @@
+numpy
+scipy
+pandas
+pyarrow
+pillow
+matplotlib
+opencv-python-headless
+av
+scikit-learn

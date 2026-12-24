@@ -1,0 +1,17 @@
+id,day,start,operator,object,object_kg,remark
+rec_01,1,08:16,Faisal,red crate,0.780,good take
+rec_02,1,08:21,Omar,pipe piece,0.715,slow on purpose
+rec_03,1,08:25,Noor,bottle,0.415,"second try, fine"
+rec_04,1,08:32,Faisal,red crate,0.457,light flickered once
+rec_05,1,08:38,Noor,red crate,0.313,slow on purpose
+rec_06,1,08:44,Bilal,wooden block,0.365,"second try, fine"
+rec_07,1,08:50,Sana,pipe piece,1.642,arm waited while I moved the table
+rec_08,1,08:52,Faisal,bag of screws,0.667,
+rec_09,2,08:29,Hina,metal bracket,0.426,good take
+rec_10,2,08:31,Noor,red crate,0.605,
+rec_11,2,08:35,Sana,bottle,0.330,bumped the arm with my elbow around 17 s
+rec_12,2,08:38,Sana,battery pack,1.772,"second try, fine"
+rec_13,2,08:42,Faisal,metal bracket,0.675,
+rec_14,2,08:48,Mehwish,wooden block,0.841,light flickered once
+rec_15,2,08:55,Ayan,bag of screws,0.826,good take
+rec_16,2,09:02,Hina,bag of screws,0.768,bumped the arm with my elbow around 20 s

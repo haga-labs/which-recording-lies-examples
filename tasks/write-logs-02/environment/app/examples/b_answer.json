@@ -1,0 +1,67 @@
+{
+ "rec_01": {
+  "verdict": "fault",
+  "fault": "torque_swapped",
+  "where": "joint_5+joint_6"
+ },
+ "rec_02": {
+  "verdict": "fault",
+  "fault": "wrong_weight",
+  "where": "object"
+ },
+ "rec_03": {
+  "verdict": "fault",
+  "fault": "unlisted_push",
+  "where": "arm",
+  "from_s": 8.85
+ },
+ "rec_04": {
+  "verdict": "ok"
+ },
+ "rec_05": {
+  "verdict": "ok"
+ },
+ "rec_06": {
+  "verdict": "fault",
+  "fault": "high_friction",
+  "where": "joint_5"
+ },
+ "rec_07": {
+  "verdict": "ok"
+ },
+ "rec_08": {
+  "verdict": "cannot_tell"
+ },
+ "rec_09": {
+  "verdict": "fault",
+  "fault": "high_friction",
+  "where": "joint_1"
+ },
+ "rec_10": {
+  "verdict": "cannot_tell"
+ },
+ "rec_11": {
+  "verdict": "ok"
+ },
+ "rec_12": {
+  "verdict": "ok"
+ },
+ "rec_13": {
+  "verdict": "ok"
+ },
+ "rec_14": {
+  "verdict": "fault",
+  "fault": "wrong_weight",
+  "where": "object"
+ },
+ "rec_15": {
+  "verdict": "fault",
+  "fault": "torque_swapped",
+  "where": "joint_4+joint_5"
+ },
+ "rec_16": {
+  "verdict": "fault",
+  "fault": "torque_swapped",
+  "where": "joint_5+joint_6"
+ }
+}

@@ -1,0 +1,125 @@
+{
+ "tolerance_s": 1.0,
+ "recordings": {
+  "rec_01": {
+   "verdict": "cannot_tell",
+   "fault": null,
+   "where": "video",
+   "from_s": null
+  },
+  "rec_02": {
+   "verdict": "fault",
+   "fault": "late_video",
+   "where": "video",
+   "from_s": null
+  },
+  "rec_03": {
+   "verdict": "fault",
+   "fault": "not_placed",
+   "where": "object",
+   "from_s": null
+  },
+  "rec_04": {
+   "verdict": "ok",
+   "fault": null,
+   "where": null,
+   "from_s": null
+  },
+  "rec_05": {
+   "verdict": "ok",
+   "fault": null,
+   "where": null,
+   "from_s": null
+  },
+  "rec_06": {
+   "verdict": "ok",
+   "fault": null,
+   "where": null,
+   "from_s": null
+  },
+  "rec_07": {
+   "verdict": "fault",
+   "fault": "wrong_video",
+   "where": "video",
+   "from_s": null
+  },
+  "rec_08": {
+   "verdict": "ok",
+   "fault": null,
+   "where": null,
+   "from_s": null
+  },
+  "rec_09": {
+   "verdict": "fault",
+   "fault": "wrong_object",
+   "where": "purple",
+   "from_s": null
+  },
+  "rec_10": {
+   "verdict": "ok",
+   "fault": null,
+   "where": null,
+   "from_s": null
+  },
+  "rec_11": {
+   "verdict": "fault",
+   "fault": "not_placed",
+   "where": "object",
+   "from_s": null
+  },
+  "rec_12": {
+   "verdict": "ok",
+   "fault": null,
+   "where": null,
+   "from_s": null
+  },
+  "rec_13": {
+   "verdict": "fault",
+   "fault": "wrong_video",
+   "where": "video",
+   "from_s": null
+  },
+  "rec_14": {
+   "verdict": "fault",
+   "fault": "wrong_video",
+   "where": "video",
+   "from_s": null
+  },
+  "rec_15": {
+   "verdict": "ok",
+   "fault": null,
+   "where": null,
+   "from_s": null
+  },
+  "rec_16": {
+   "verdict": "fault",
+   "fault": "camera_moved",
+   "where": "camera",
+   "from_s": 4.39
+  },
+  "rec_17": {
+   "verdict": "fault",
+   "fault": "not_placed",
+   "where": "object",
+   "from_s": null
+  },
+  "rec_18": {
+   "verdict": "ok",
+   "fault": null,
+   "where": null,
+   "from_s": null
+  },
+  "rec_19": {
+   "verdict": "fault",
+   "fault": "wrong_place",
+   "where": "green",
+   "from_s": null
+  },
+  "rec_20": {
+   "verdict": "cannot_tell",
+   "fault": null,
+   "where": "video",
+   "from_s": null
+  }
+ }
+}

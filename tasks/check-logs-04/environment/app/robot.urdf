@@ -1,0 +1,56 @@
+<?xml version="1.0"?>
+<robot name="arm">
+  <link name="base"/>
+  <link name="link_1">
+    <inertial><origin xyz="-0.00452 0.01647 0.01812" rpy="0 0 0"/><mass value="2.4001"/><inertia ixx="0.004031" ixy="0" ixz="0" iyy="0.004031" iyz="0" izz="0.001670"/></inertial>
+  </link>
+  <link name="link_2">
+    <inertial><origin xyz="0.02326 -0.00463 0.17473" rpy="0 0 0"/><mass value="4.4946"/><inertia ixx="0.070387" ixy="0" ixz="0" iyy="0.071062" iyz="0" izz="0.003627"/></inertial>
+  </link>
+  <link name="link_3">
+    <inertial><origin xyz="0.05675 -0.00036 0.01160" rpy="0 0 0"/><mass value="1.5594"/><inertia ixx="0.001195" ixy="0" ixz="0" iyy="0.005226" iyz="0" izz="0.005186"/></inertial>
+  </link>
+  <link name="link_4">
+    <inertial><origin xyz="0.05444 0.00770 0.00379" rpy="0 0 0"/><mass value="1.2609"/><inertia ixx="0.000972" ixy="0" ixz="0" iyy="0.003639" iyz="0" izz="0.003639"/></inertial>
+  </link>
+  <link name="link_5">
+    <inertial><origin xyz="0.02862 0.00833 -0.00506" rpy="0 0 0"/><mass value="0.8537"/><inertia ixx="0.000723" ixy="0" ixz="0" iyy="0.001464" iyz="0" izz="0.001464"/></inertial>
+  </link>
+  <link name="link_6">
+    <inertial><origin xyz="0.05848 -0.00625 -0.00052" rpy="0 0 0"/><mass value="0.6145"/><inertia ixx="0.000576" ixy="0" ixz="0" iyy="0.001811" iyz="0" izz="0.001811"/></inertial>
+  </link>
+  <link name="hand"/>
+  <joint name="joint_1" type="revolute">
+    <parent link="base"/><child link="link_1"/>
+    <origin xyz="0.00000 0.00000 0.10191" rpy="0 0 0"/><axis xyz="0.00000 0.00000 1.00000"/>
+    <limit lower="-2.7843" upper="2.7843" velocity="2.723" effort="90.0"/>
+  </joint>
+  <joint name="joint_2" type="revolute">
+    <parent link="link_1"/><child link="link_2"/>
+    <origin xyz="0.00000 0.00000 0.07442" rpy="0 0 0"/><axis xyz="0.00000 1.00000 0.00000"/>
+    <limit lower="-2.0785" upper="2.0785" velocity="2.736" effort="110.0"/>
+  </joint>
+  <joint name="joint_3" type="revolute">
+    <parent link="link_2"/><child link="link_3"/>
+    <origin xyz="0.04311 0.00000 0.38072" rpy="0 0 0"/><axis xyz="0.00000 1.00000 0.00000"/>
+    <limit lower="-2.4430" upper="2.4430" velocity="3.179" effort="70.0"/>
+  </joint>
+  <joint name="joint_4" type="revolute">
+    <parent link="link_3"/><child link="link_4"/>
+    <origin xyz="0.13709 0.00000 0.02149" rpy="0 0 0"/><axis xyz="1.00000 0.00000 0.00000"/>
+    <limit lower="-2.8914" upper="2.8914" velocity="4.023" effort="22.0"/>
+  </joint>
+  <joint name="joint_5" type="revolute">
+    <parent link="link_4"/><child link="link_5"/>
+    <origin xyz="0.12045 0.00000 0.00000" rpy="0 0 0"/><axis xyz="0.00000 1.00000 0.00000"/>
+    <limit lower="-2.1755" upper="2.1755" velocity="3.832" effort="18.0"/>
+  </joint>
+  <joint name="joint_6" type="revolute">
+    <parent link="link_5"/><child link="link_6"/>
+    <origin xyz="0.06873 0.00000 0.00000" rpy="0 0 0"/><axis xyz="1.00000 0.00000 0.00000"/>
+    <limit lower="-3.0397" upper="3.0397" velocity="4.460" effort="12.0"/>
+  </joint>
+  <joint name="hand_fixed" type="fixed">
+    <parent link="link_6"/><child link="hand"/><origin xyz="0.11669 0.00000 0.00000" rpy="0.00000 1.57080 0.00000"/>
+  </joint>
+</robot>

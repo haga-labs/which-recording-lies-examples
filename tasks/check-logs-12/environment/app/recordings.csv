@@ -1,0 +1,37 @@
+id,day,start,operator,object,object_kg,remark
+rec_01,1,08:05,Faisal,battery pack,0.364,
+rec_02,1,08:08,Mehwish,blue box,0.419,camera cable checked before start
+rec_03,1,08:10,Bilal,toolbox tray,0.251,light flickered once
+rec_04,1,08:15,Sana,red crate,0.494,camera cable checked before start
+rec_05,1,08:20,Ayan,metal bracket,0.448,had to hold the arm for a moment near 11 s
+rec_06,1,08:23,Ayan,blue box,0.880,"second try, fine"
+rec_07,1,08:25,Faisal,wooden block,0.579,
+rec_08,1,08:30,Bilal,pipe piece,0.823,joint 4 sounded rough to me
+rec_09,1,08:32,Hina,battery pack,1.533,
+rec_10,1,08:35,Bilal,red crate,0.547,arm waited while I moved the table
+rec_11,1,08:36,Hina,bottle,0.269,slow on purpose
+rec_12,1,08:40,Noor,bottle,0.709,slow on purpose
+rec_13,2,08:58,Sana,steel cup,0.609,
+rec_14,2,09:03,Faisal,metal bracket,0.430,"second try, fine"
+rec_15,2,09:08,Omar,bag of screws,0.493,slow on purpose
+rec_16,2,09:12,Omar,bag of screws,0.678,
+rec_17,2,09:16,Omar,toolbox tray,0.768,
+rec_18,2,09:22,Ayan,blue box,0.358,
+rec_19,2,09:24,Hina,wooden block,0.579,
+rec_20,2,09:30,Ayan,metal bracket,0.541,
+rec_21,2,09:34,Hina,red crate,0.371,"second try, fine"
+rec_22,2,09:38,Noor,blue box,0.266,good take
+rec_23,3,08:33,Sana,toolbox tray,0.670,"I leaned on the arm at about 7 s, kept the take"
+rec_24,3,08:35,Sana,bag of screws,0.852,
+rec_25,3,08:39,Ayan,pipe piece,0.669,"second try, fine"
+rec_26,3,08:44,Faisal,metal bracket,0.558,bumped the arm with my elbow around 6 s
+rec_27,3,08:49,Sana,bottle,1.411,slow on purpose
+rec_28,3,08:52,Noor,wooden block,0.381,light flickered once
+rec_29,3,08:58,Ayan,battery pack,0.860,arm waited while I moved the table
+rec_30,3,09:02,Sana,pipe piece,0.878,
+rec_31,3,09:09,Ayan,bottle,0.740,light flickered once
+rec_32,3,09:11,Ayan,metal bracket,0.619,light flickered once
+rec_33,3,09:18,Sana,battery pack,0.737,"second try, fine"
+rec_34,3,09:22,Omar,wooden block,0.833,camera cable checked before start
+rec_35,3,09:24,Sana,red crate,0.626,slow on purpose
+rec_36,3,09:26,Noor,bottle,0.764,

@@ -1,0 +1,17 @@
+id,day,start,operator,object,object_kg,remark
+rec_01,1,08:29,Bilal,battery pack,0.646,arm waited while I moved the table
+rec_02,1,08:36,Noor,metal bracket,0.685,bumped the arm with my elbow around 11 s
+rec_03,1,08:42,Faisal,battery pack,0.426,
+rec_04,1,08:44,Sana,toolbox tray,0.403,had to hold the arm for a moment near 9 s
+rec_05,1,08:50,Bilal,blue box,0.619,
+rec_06,1,08:53,Omar,bag of screws,0.307,arm felt heavier than usual
+rec_07,1,08:55,Omar,wooden block,0.586,arm waited while I moved the table
+rec_08,1,09:01,Mehwish,bottle,0.481,arm waited while I moved the table
+rec_09,1,09:07,Sana,metal bracket,0.758,light flickered once
+rec_10,2,08:14,Mehwish,blue box,0.876,touched the arm at about 9 s
+rec_11,2,08:17,Noor,metal bracket,0.673,clock on the PC looked strange this morning
+rec_12,2,08:21,Noor,metal bracket,0.612,"second try, fine"
+rec_13,2,08:25,Bilal,metal bracket,0.336,had to hold the arm for a moment near 24 s
+rec_14,2,08:27,Bilal,toolbox tray,0.648,
+rec_15,2,08:30,Ayan,steel cup,0.614,slow on purpose
+rec_16,2,08:33,Bilal,bottle,0.593,slow on purpose
